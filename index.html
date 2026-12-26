@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ps" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Afghanistan — د افغانستان تاریخ، کلتور، ولایتونه او طبیعي ښکلاوې.">
+  <title>Discover Afghanistan</title>
+  <style>
+    :root{--green:#176b45;--gold:#e4b64d;--ink:#17231d;--muted:#66736b;--paper:#f7f8f5;--white:#fff}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{background:#fff;border-bottom:1px solid #e7ece8;position:sticky;top:0;z-index:5}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+    .brand{font-weight:850;font-size:1.15rem;color:var(--green);letter-spacing:.1px}
+    .tools{display:flex;align-items:center;gap:10px}.lang{border:1px solid #d7e0da;background:#fff;border-radius:10px;padding:8px 12px;font:inherit}
+    .hero{margin:24px auto 30px;border-radius:24px;overflow:hidden;min-height:350px;display:grid;align-items:center;background:linear-gradient(90deg,rgba(8,28,19,.78),rgba(8,28,19,.22)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff}
+    [dir="rtl"] .hero{background-image:linear-gradient(270deg,rgba(8,28,19,.78),rgba(8,28,19,.22)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85')}
+    .hero-content{padding:42px;max-width:680px}.eyebrow{color:#f3d17e;font-weight:700}.hero h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.15;margin:8px 0 14px}.hero p{font-size:1.08rem;max-width:580px}
+    .btn{display:inline-block;background:var(--gold);color:#18251d;padding:10px 18px;border-radius:11px;font-weight:750;margin-top:10px}
+    section{margin:34px auto}.section-title{font-size:1.7rem;margin:0 0 6px}.intro{color:var(--muted);margin:0 0 18px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid #e7ece8;border-radius:17px;padding:20px;box-shadow:0 5px 20px rgba(20,50,32,.035)}
+    .icon{font-size:1.8rem}.card h3{margin:7px 0 4px}.card p{margin:0;color:var(--muted)}
+    .about{background:#eaf1ec;border-radius:20px;padding:24px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:center}
+    .about img{width:100%;height:220px;object-fit:cover;border-radius:14px}
+    footer{margin-top:42px;background:#13291e;color:#eaf2ec;padding:25px 0;text-align:center}
+    footer small{color:#c1d0c6}
+    @media(max-width:720px){.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.hero{min-height:320px}.hero-content{padding:26px}}
+    @media(max-width:460px){.grid{grid-template-columns:1fr}.brand{font-size:1rem}.nav{justify-content:center}.hero h1{font-size:2.2rem}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">🇦🇫 Discover Afghanistan</a>
+  <div class="tools"><label for="language" id="languageLabel">ژبه</label>
+    <select class="lang" id="language" aria-label="Choose language">
+      <option value="ps">پښتو</option><option value="fa">دری</option><option value="en">English</option>
+    </select>
+  </div>
+</div></header>
+<main class="wrap">
+  <div class="hero"><div class="hero-content">
+    <div class="eyebrow" data-i18n="eyebrow">د افغانستان پېژندنه</div>
+    <h1 data-i18n="headline">افغانستان وپېژنئ</h1>
+    <p data-i18n="subhead">د افغانستان له تاریخ، کلتور، ولایتونو او طبیعي ښکلاوو سره بلد شئ.</p>
+    <a class="btn" href="#discover" data-i18n="explore">سپړنه پیل کړئ</a>
+  </div></div>
+
+  <section id="discover">
+    <h2 class="section-title" data-i18n="sectionsTitle">د افغانستان په اړه معلومات</h2>
+    <p class="intro" data-i18n="sectionsIntro">د افغانستان د پېژندلو لپاره بېلابېلې برخې وپلټئ.</p>
+    <div class="grid">
+      <article class="card"><div class="icon">🏛️</div><h3 data-i18n="history">تاریخ</h3><p data-i18n="historyText">د افغانستان د لرغوني او معاصر تاریخ په اړه ولولئ.</p></article>
+      <article class="card"><div class="icon">🗺️</div><h3 data-i18n="provinces">ولایتونه</h3><p data-i18n="provincesText">د افغانستان له ولایتونو، ښارونو او سیمو سره بلد شئ.</p></article>
+      <article class="card"><div class="icon">🏔️</div><h3 data-i18n="nature">طبیعي ښکلاوې</h3><p data-i18n="natureText">غرونه، جهیلونه، درې او طبیعي منظرې وپېژنئ.</p></article>
+      <article class="card"><div class="icon">🎨</div><h3 data-i18n="culture">کلتور او دودونه</h3><p data-i18n="cultureText">ژبې، دودونه، لاسي صنایع او سیمه‌ییز هنرونه.</p></article>
+      <article class="card"><div class="icon">🍲</div><h3 data-i18n="food">خواړه</h3><p data-i18n="foodText">د افغانستان له دودیزو خوړو او پخلي سره اشنا شئ.</p></article>
+      <article class="card"><div class="icon">📚</div><h3 data-i18n="education">ښوونه او روزنه</h3><p data-i18n="educationText">د زده‌کړې، پوهنتونونو او علمي ژوند په اړه معلومات.</p></article>
+    </div>
+  </section>
+
+  <section class="about">
+    <div><h2 class="section-title" data-i18n="aboutTitle">د افغانستان په اړه</h2>
+      <p data-i18n="aboutText">افغانستان په منځنۍ او سویلي اسیا کې پروت یو غرنی او په وچه کې راګیر هېواد دی. دا ویب‌سایټ د دې هېواد د تاریخ، خلکو، کلتور او سیمو په اړه معلومات په پښتو، دري او انګلیسي وړاندې کوي.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85" alt="Mountain landscape">
+  </section>
+</main>
+<footer><div class="wrap"><strong>Discover Afghanistan 🇦🇫</strong><br><small data-i18n="footer">د افغانستان د پېژندنې لپاره یو وړیا معلوماتي ویب‌سایټ</small></div></footer>
+<script>
+const translations = {
+ ps:{languageLabel:"ژبه",eyebrow:"د افغانستان پېژندنه",headline:"افغانستان وپېژنئ",subhead:"د افغانستان له تاریخ، کلتور، ولایتونو او طبیعي ښکلاوو سره بلد شئ.",explore:"سپړنه پیل کړئ",sectionsTitle:"د افغانستان په اړه معلومات",sectionsIntro:"د افغانستان د پېژندلو لپاره بېلابېلې برخې وپلټئ.",history:"تاریخ",historyText:"د افغانستان د لرغوني او معاصر تاریخ په اړه ولولئ.",provinces:"ولایتونه",provincesText:"د افغانستان له ولایتونو، ښارونو او سیمو سره بلد شئ.",nature:"طبیعي ښکلاوې",natureText:"غرونه، جهیلونه، درې او طبیعي منظرې وپېژنئ.",culture:"کلتور او دودونه",cultureText:"ژبې، دودونه، لاسي صنایع او سیمه‌ییز هنرونه.",food:"خواړه",foodText:"د افغانستان له دودیزو خوړو او پخلي سره اشنا شئ.",education:"ښوونه او روزنه",educationText:"د زده‌کړې، پوهنتونونو او علمي ژوند په اړه معلومات.",aboutTitle:"د افغانستان په اړه",aboutText:"افغانستان په منځنۍ او سویلي اسیا کې پروت یو غرنی او په وچه کې راګیر هېواد دی. دا ویب‌سایټ د دې هېواد د تاریخ، خلکو، کلتور او سیمو په اړه معلومات په پښتو، دري او انګلیسي وړاندې کوي.",footer:"د افغانستان د پېژندنې لپاره یو وړیا معلوماتي ویب‌سایټ"},
+ fa:{languageLabel:"زبان",eyebrow:"آشنایی با افغانستان",headline:"افغانستان را بشناسید",subhead:"با تاریخ، فرهنگ، ولایت‌ها و زیبایی‌های طبیعی افغانستان آشنا شوید.",explore:"کاوش را آغاز کنید",sectionsTitle:"معلومات درباره افغانستان",sectionsIntro:"بخش‌های گوناگون را برای شناخت افغانستان بررسی کنید.",history:"تاریخ",historyText:"درباره تاریخ باستان و معاصر افغانستان بخوانید.",provinces:"ولایت‌ها",provincesText:"با ولایت‌ها، شهرها و مناطق افغانستان آشنا شوید.",nature:"زیبایی‌های طبیعی",natureText:"کوه‌ها، دریاچه‌ها، دره‌ها و چشم‌اندازهای طبیعی را بشناسید.",culture:"فرهنگ و عنعنات",cultureText:"زبان‌ها، عنعنات، صنایع دستی و هنرهای محلی.",food:"غذاها",foodText:"با غذاهای سنتی و آشپزی افغانستان آشنا شوید.",education:"آموزش و پرورش",educationText:"معلومات درباره آموزش، پوهنتون‌ها و زندگی علمی.",aboutTitle:"درباره افغانستان",aboutText:"افغانستان کشوری کوهستانی و محاط به خشکه در آسیای مرکزی و جنوبی است. این وب‌سایت معلوماتی درباره تاریخ، مردم، فرهنگ و مناطق این کشور را به زبان‌های پشتو، دری و انگلیسی ارائه می‌کند.",footer:"یک وب‌سایت معلوماتی رایگان برای معرفی افغانستان"},
+ en:{languageLabel:"Language",eyebrow:"Discover Afghanistan",headline:"Discover Afghanistan",subhead:"Explore Afghanistan’s history, culture, provinces and natural beauty.",explore:"Start exploring",sectionsTitle:"Explore Afghanistan",sectionsIntro:"Discover the many sides of Afghanistan through these topics.",history:"History",historyText:"Read about Afghanistan’s ancient and modern history.",provinces:"Provinces",provincesText:"Learn about Afghanistan’s provinces, cities and regions.",nature:"Natural beauty",natureText:"Discover mountains, lakes, valleys and landscapes.",culture:"Culture and traditions",cultureText:"Explore languages, traditions, handicrafts and local arts.",food:"Food",foodText:"Get to know traditional Afghan dishes and cooking.",education:"Education",educationText:"Information about learning, universities and academic life.",aboutTitle:"About Afghanistan",aboutText:"Afghanistan is a mountainous, landlocked country in Central and South Asia. This website shares information about the country’s history, people, culture and regions in Pashto, Dari and English.",footer:"A free information website introducing Afghanistan"}
+};
+const picker=document.getElementById('language');
+function setLanguage(lang){
+ const t=translations[lang]; document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='en'?'ltr':'rtl';
+ document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(t[key])el.textContent=t[key]});
+ document.getElementById('languageLabel').textContent=t.languageLabel;
+}
+picker.addEventListener('change',e=>setLanguage(e.target.value));
+setLanguage('ps');
+</script>
+</body></html>
